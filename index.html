@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Eminence | Personal Website and Portfolio">
+    <title>Eminence | Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@400;700;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-wrapper">
+        <div class="bg-overlay"></div>
+    </div>
+
+
+    <section class="hero-section">
+        <div class="profile-card glass-panel" id="profileCard">
+            <div class="avatar-container">
+
+                <img src="avatar.jpg" alt="Basil" class="avatar" onerror="this.src='avatar.png'; this.onerror=null;">
+                <div class="avatar-glow"></div>
+            </div>
+
+            <h1 class="name">Eminence</h1>
+            <div class="info-badges">
+                <div class="info-badge">
+                    <i class="fas fa-birthday-cake"></i> 7/3
+                </div>
+                <div class="info-badge">
+                    <i class="fas fa-map-marker-alt"></i> Riyadh
+                </div>
+            </div>
+
+            <div class="status-note">
+                <i class="fas fa-quote-left"></i>
+                <span>Holding you holding me</span>
+                <i class="fas fa-quote-right"></i>
+            </div>
+
+            <div class="favorite-song">
+                <div class="player-top">
+                    <div class="song-details">
+                        <div class="song-info">
+                            <i class="fas fa-compact-disc" id="discIcon"></i>
+                            <span>Twizzler By Cigerattes After $ex</span>
+                        </div>
+                        <div class="volume-control">
+                            <i class="fas fa-volume-up" id="volumeIcon"></i>
+                            <input type="range" id="volumeSlider" class="volume-slider" min="0" max="1" step="0.01"
+                                value="0.4">
+                        </div>
+                    </div>
+                    <button id="playBtn" class="play-btn">
+                        <i class="fas fa-play" id="playIcon"></i>
+                    </button>
+                </div>
+                <div class="time-control">
+                    <span id="currentTimeDisplay">0:00</span>
+                    <input type="range" id="timeSlider" class="time-slider" min="0" max="199" value="0">
+                    <span id="durationDisplay">3:19</span>
+                </div>
+
+                <audio id="bgMusic" src="song.mp3" loop></audio>
+            </div>
+
+            <div class="social-links">
+                <a href="https://instagram.com/8vazt" target="_blank" class="social-btn instagram">
+                    <i class="fab fa-instagram"></i>
+                    <span>@8vazt</span>
+                </a>
+                <a href="https://tellonym.me/eminence_2" target="_blank" class="social-btn tellonym">
+                    <i class="fas fa-comment-dots"></i>
+                    <span>Tellonym</span>
+                </a>
+                <a href="https://steamcommunity.com/profiles/76561199085265429/" target="_blank" class="social-btn steam">
+                    <i class="fab fa-steam"></i>
+                    <span>Steam</span>
+                </a>
+            </div>
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+
+
+    <section class="partners-section">
+        <h2 class="clips-title partners-title">My Group</h2>
+        <div class="partners-container">
+
+<a href="https://discord.gg/7q6ydGuj4w" target="_blank" class="partner-card clip-item hidden from-bottom"
+                style="text-decoration: none; transition-delay: 0.1s;">
+                <div class="partner-icon">
+                    <img src="paradise-logo.png" alt="Paradise Server" class="server-logo"
+                        onerror="this.src='avatar.png'; this.onerror=null;">
+                </div>
+                <div class="partner-content">
+                    <h3>Paradise</h3>
+                    <p>Connect with the new community.</p>
+                </div>
+                <div class="join-btn-container">
+                    <span class="join-btn-pill">Join Now <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Eminence. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
